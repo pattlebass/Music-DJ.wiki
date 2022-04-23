@@ -1,6 +1,6 @@
 If you wish to do time-consuming tasks, like adding a baseline, opening the project in a text editor might be helpful.
 
-## Here's how to find the project
+## How to find the project file
 1. Click this button in the project list to open the folder containing all your projects.
 
 ![](https://i.imgur.com/oAaDMrQ.png)
