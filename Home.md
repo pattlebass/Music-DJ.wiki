@@ -1,0 +1,2 @@
+# Welcome to the Music-DJ wiki!
+MusicDJ used to be a song-making app found on Sony Ericsson phones. This is a remake that uses the original samples (although not at a very high quality) and is made with the Godot Engine.
