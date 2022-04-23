@@ -1,4 +1,3 @@
-# Modify projects with a text editor
 If you wish to do time-consuming tasks, like adding a baseline, opening the project in a text editor might be helpful.
 
 ## Here's how to find the project
