@@ -9,7 +9,7 @@ If you wish to do time-consuming tasks, like adding a baseline, opening the proj
 3. That's it! You can now modify the file. Make sure you don't have this project open in MusicDJ.
 
 ## Understanding the format
-In version `1.2.4-beta` and onwards, `.mdj` files are just JSON files with a different extension.
+In version `1.3-beta` and onwards, `.mdj` files are just JSON files with a different extension.
 
 There is an array which contains 4 other arrays. Each array represents one instrument track, like this:
 
